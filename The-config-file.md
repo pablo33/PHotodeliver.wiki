@@ -10,7 +10,7 @@ This is the default config file. You can edit this values. Remember that this fi
 
 **eventminpictures** = 8  # Minimum number of pictures to assign a day-event
 
-**gap** = 60*60*5  # Number of seconds between shots to be considered both pictures to the same event.
+**gap** = 60\*60\*5  # Number of seconds between shots to be considered both pictures to the same event.
 
 **copymode** =* 'm'*  #  'c' for copy or 'm' to move new files
 considerdestinationitems = True  # Consider destination items in order to group media files in events.
