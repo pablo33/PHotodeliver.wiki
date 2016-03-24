@@ -6,16 +6,18 @@ This is the default config file. You can edit this values. Remember that this fi
 
 **renamemovies** = *True*  # This option adds a creation date in movies file-names (wich doesn't have Exif Metadata)  
 
-**renamephotos** = *True*  # This option adds a creation date in media file-names (useful if you want to modify them)
-eventminpictures = 8  # Minimum number of pictures to assign a day-event
+**renamephotos** = *True*  # This option adds a creation date in media file-names (useful if you want to modify them)  
+
+**eventminpictures** = 8  # Minimum number of pictures to assign a day-event
 
 **gap** = 60*60*5  # Number of seconds between shots to be considered both pictures to the same event.
 
 **copymode** =* 'm'*  #  'c' for copy or 'm' to move new files
 considerdestinationitems = True  # Consider destination items in order to group media files in events.
 
-**moveexistentfiles** = *True*  # True / False ...... True for move/reagroup or False to keep existent files at its place (Do nothing).
-ignoreTrash = *True*  # True / False .... Ignore paths starting with '.Trash'
+**moveexistentfiles** = *True*  # True / False ...... True for move/reagroup or False to keep existent files at its place (Do nothing).  
+
+**ignoreTrash** = *True*  # True / False .... Ignore paths starting with '.Trash'
 
 **preservealbums** = *True*  #  True / False  .... Do not include in fileScanning albums. An album is defined by a path that ends in _  pex.  /2015/2015 my album to preserve_/items.png 
 
