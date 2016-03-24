@@ -25,7 +25,7 @@ considerdestinationitems = True  # Consider destination items in order to group 
 
 **cleaning** = *True*  # True / False .....  Cleans empty folders (only folders that had contained photos)
 
-**latestmediagap** = 6*30*24*60*60  # Seconds from 'now' to consider that item is one of the lattest media. You can override interact with this media.
+**latestmediagap** = 6\*30\*24\*60\*60  # Seconds from 'now' to consider that item is one of the lattest media. You can override interact with this media.
 
 **donotmovelastmedia** = *False*  # True / False ..... True means that the new lattest media will not be moved from its place.
 
