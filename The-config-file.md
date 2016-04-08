@@ -2,7 +2,7 @@ This is the default config file. You can edit this values. Remember that this fi
 
 **originlocation** = *'/home/user/Pictures/originlocation'*  #  Path from where retrieve new images. Yes, I said new, because one of the philosofy of the script is to move files from one place to another.  
 
-**destination** = *'/home/user/Pictures/destlocation'*  # 'Path to where you want to store your photos'. This path is going to be the final path to where the files goes. On the process files already stored in this place are having in mind and it also counts to group pictures on events.
+**destination** = *'/home/user/Pictures/destlocation'*  # 'Path where you want to store your photos to'. This path is going to be the final path to where the files goes. On the process files already stored in this place are having in mind and it also counts to group pictures on events.
 
 **renamemovies** = *True*  # This option adds a creation date in movies file-names (wich doesn't have Exif Metadata)  
 
