@@ -13,7 +13,7 @@ convert .png images into .jpg images with EXIF date.
 
 1) I searched a way to manage my photos. I find lots of hostings and software that reads the EXIF metadata to sort the photographs; they are all date-sorted. But not all of my images already had this data. Actually, I had lots of them without EXIF metadata, because the were taken by scanning old paper pictures or simply they were digital photos that were created by computer (screenshots, renders and other stuff) . This photos without an EXIF date-taken metadate, usually goes to the "no date" event, messing all around.
 
-Fortunately, I had lots of image photos in a kind of date-folder-tree structure. I used to sorting this folders in a structure like YEAR/year-month/photograph 001.jpg ....  or the like. So I had the picture’s date, but I had to insert it into the image before use some software to managing them.  
+Fortunately, I had lots of image photos in a kind of date-folder-tree structure. I used to sorting this folders in a structure like YEAR/year-month/photograph 001.jpg ....  or the like. So I had the picture’s date, but I needed to insert it into the image before I could use some software to manage them.  
 
 That's what this script does. It tries to obtain the most suitable date for the image and inserts it into the file as EXIF metadata. During the process, the files are moved from one or more places to another, so you can easily follow the progress of metadatation.  
 
@@ -27,12 +27,12 @@ I use this script to retrieve the date from the filename and insert it into de i
 # How to run this script
 This is a python3 script made for linux.
 You can run it by downloading it and running:
-`$python3 PhotodeliverII.py`
+`python3 PhotodeliverII.py`
 
 The first time you run the script, it generates a config file in your home directory ~/.Photodeliver/Photodelivercfg.py  
 The config file has the default values. You can configure this defaults or override them by using command line options.  
 run this for command line help:  
-`$ python3 PhotodeliverII.py  --help`
+`python3 PhotodeliverII.py  --help`
 
 This script will generate a log file at the location from where it is run.  
 
