@@ -37,7 +37,7 @@ run this for command line help:
 This script will generate a log file at the location from where it is run.  
 
 # Dependencies #
-* python3  
-* GExiv2. for handle metadata.  
-* python3-pil - Python Imaging Library (Python3). Image conversion (png to jpg)
-* tifig utility - grabbed from git at [https://github.com/monostream/tifig](https://github.com/monostream/tifig)
+* **python3**  
+* **GExiv2**. for handle metadata.  
+* **python3**-pil - Python Imaging Library (Python3). Image conversion (png to jpg)
+* **tifig** utility - grabbed from [https://github.com/monostream/tifig](https://github.com/monostream/tifig)
