@@ -28,7 +28,7 @@ This is the default config file that is generated for the first time you run the
 
 **storefilemetadata**  =  **True**   # True means that guessed date of creation will be stored into the file-archive as EXIF metadata.  
 
-**convert** = **True**   # True / False ......  Try to convert image formats in JPG  
+**convert** = **True**   # True / False ......  Try to convert image formats in JPG. Only **bmp**, **png** and **heic** images. You'll need to put the **tifig** executable at your ~./Photodeliver user directory and make sure you add permissions to execute the binary.
 
 **centinelmode** = **False**   # True / False ......  True means that the routine keeps resident in memory, it loops every centinelsecondssleep. You'll want this for configure a Hot folder for Dropbox or for a SD-Card mounting point on the system.  
 
