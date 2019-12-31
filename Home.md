@@ -7,7 +7,7 @@ Group images into event's folder structure, auto-reorganization of folders witho
 Check for new files in hot-folders and move them to the destination folder, merging them with existent ones.  
 Optionally:  
 Store a the most suitable date into the EXIF metadata by selecting the most appropriate image's date (own Exif, text retrieved from the filename or folders, last modification file attribute).  
-convert .png images into .jpg images with EXIF date.  
+convert .png images into .jpg images with EXIF date. And convert heic images into jpg using the tifig utility.
 
 # Why do I use this script?
 
@@ -39,4 +39,5 @@ This script will generate a log file at the location from where it is run.
 # Dependencies #
 * python3  
 * GExiv2. for handle metadata.  
-* python3-pil - Python Imaging Library (Python3). Image conversion (png to jpg)  
+* python3-pil - Python Imaging Library (Python3). Image conversion (png to jpg)
+* tifig utility - grabbed from git at [https://github.com/monostream/tifig](https://github.com/monostream/tifig)
